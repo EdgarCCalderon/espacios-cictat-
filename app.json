@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Espacios CICTAT",
+    "slug": "espacios-cictat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "espacioscictat",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FAF7F2",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "mx.ujat.cictat.espacioscictat"
+    },
+    "android": {
+      "package": "mx.ujat.cictat.espacioscictat",
+      "adaptiveIcon": {
+        "backgroundColor": "#FAF7F2",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png",
+      "name": "Espacios CICTAT — DACyTI UJAT",
+      "shortName": "Espacios CICTAT",
+      "themeColor": "#FAF7F2",
+      "backgroundColor": "#FAF7F2"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sharing"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "backgroundColor": "#FAF7F2",
+      "resizeMode": "contain"
+    }
+  }
+}
